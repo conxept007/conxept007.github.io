@@ -1,147 +1,245 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>onestop.com; Home of sermons</title>
-    <link href="./Resources/css/style.css" type="text/css" rel="stylesheet">
-  <script src="https://kit.fontawesome.com/53598e60a3.js" crossorigin="anonymous"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Church events and sermons</title>
+<meta name="claude:search" content="A folder-style Christian site. Visitors browse upcoming church events in Nigeria by state, or open sermon videos by church and year, or by topic. White background with yellow folders.">
+<style>
+:root{--bg:#fff;--card:#fff;--ink:#1c2150;--soft:#565d85;--line:#d9deee;--folder:#f2b63d;--on:#1c2150;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:42rem;margin:auto;padding:2rem 1rem}
+h1{margin:0;font-size:1.8rem;line-height:1.15}h2{margin:0;font-size:1.05rem}
+p{margin:.35rem 0;color:var(--soft)}a{color:inherit}
+input{width:100%;font:inherit;padding:.6rem .8rem;border:1px solid var(--line);border-radius:8px;margin:1rem 0;background:#fff;color:var(--ink)}
+#tabs{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--ink);border-radius:8px;overflow:hidden}
+#tabs a{padding:.6rem;text-align:center;text-decoration:none;font-weight:700}
+#tabs a[aria-current]{background:var(--ink);color:#fff}
+#path{margin:1rem 0;padding:.5rem .8rem;background:#f1f3f9;border-radius:6px}
+#folders{display:grid;grid-template-columns:repeat(auto-fill,minmax(8.5rem,1fr));gap:1rem .75rem;margin-bottom:1.5rem}
+#folders a{position:relative;margin-top:.6rem;min-height:5rem;padding:.7rem;background:var(--folder);border-radius:0 8px 8px 8px;text-decoration:none;font-weight:700;line-height:1.25;display:flex;flex-direction:column;justify-content:space-between;border-bottom:4px solid #d4961c}
+#folders a::before{content:"";position:absolute;left:0;bottom:100%;width:45%;height:.6rem;background:#d4961c;border-radius:6px 6px 0 0}
+#folders small{font-weight:400}
+#folders a[aria-current]{outline:3px solid var(--ink);outline-offset:2px}
+#folders a.empty{background:#f4f5f8;border-bottom-color:#d9deee;color:var(--soft)}#folders a.empty::before{background:#d9deee}
+article{display:flex;gap:1rem;border-bottom:1px solid var(--line);padding:1rem 0}
+.d{flex:none;width:4rem;text-align:center;line-height:1.1}.d b{display:block;font-size:2rem}.d img{width:100%;border-radius:4px}.v{width:7rem}
+button{font:inherit;padding:.3rem .8rem;border:1px solid var(--ink);border-radius:6px;background:#fff;color:var(--ink);cursor:pointer}
+button[aria-pressed="true"]{background:#1d7a46;border-color:#1d7a46;color:#fff}
+</style>
 </head>
 <body>
-    <header>
-        <nav>
-            <div class="name">OneStop.com</div>
-          
-          <!-- "Hamburger menu" / "Bar icon" to toggle the navigation links -->
-  <a href="javascript:void(0);" class="icon" onclick="myFunction()">
-    <i class="fa fa-bars"></i>
-  </a>
-            <ul id="myLinks">
-                <a href="./index.html">Home</a>
-                <a href="../../../genre.html">Genre</a>
-                <a href="../../../latest.html">Latest</a>
-                <a href="../../../about.html">About</a>
-                <a href="../../../suggest.html">Suggest</a>
-            </ul>
-          
-          
-        </nav>
-        <h1>Your Home of Sermons</h1>
-        <p>...live easy</p>
-    </header>
-    
-    <main>
-    <h2>Select from any below</h2>
-    </main>
-
-    <section class="Bigsection">
-        <div class="BigsectionB">
-    <section class="sectionA">
-        <a href="./Resources/html/CCI/cci.html">
-        <div class="Bigbox">
-            <h4>CELEBRATION CHRUCH</h4>
-            <hr>
-            <h5>Celebration Church messages arranged from 2019 till date.</h5>
-            <hr>
-            <img src="https://ccing.org/wp-content/uploads/2022/01/cropped-cci-logo-png-1536x690.png" alt="image">
-            <hr>
-            <p><b>Website:</b><a href="https://ccing.org" target="_blank">Click Here</a></p>
-        </div>
-        </a>
-    </section>
-    <section class="sectionA">
-        <a href="./Resources/html/SCC/scc.html">
-        <div class="Bigbox">
-            <h4>Saints Community Church</h4>
-            <hr>
-            <h5>Saints Community Church messages for 2022. Others will be added in due time.</h5>
-            <hr>
-            <img src="https://saintscommunity.net/resources/images/LOGO.png" alt="image">
-            <hr>
-            <p><b>Website:</b><a href="https://saintscommunity.net/" target="_blank">Click Here</a></p>
-        </div>
-        </a>
-    </section>
-    <section class="sectionA">
-        <a href="./Resources/html/SCC/scc.html">
-        <div class="Bigbox">
-            <h4>EVENTS</h4>
-            <hr>
-            <h5>Check Out Gospel Happening events for you.</h5>
-            <hr>
-            <img src="#" alt="image">
-            <hr>
-            <p><b>Website:</b><a href="#" target="_blank"></a></p>
-        </div>
-        </a>
-    </section>
-    <section class="sectionA">
-        <a href="#">
-        <div class="Bigbox">
-            <h4>Dorem Ipsum</h4>
-            <hr>
-            <h5>Grouping your sermons how you want it.</h5>
-        </div>
-        </a>
-    </section>
-    </div>
-
-    <div class="BigsectionB">
-        <section class="sectionB">
-            <div class="formA">
-                <h4>Make A Suggestion</h4>
-                <form action="./Resources/html/review.html" method="post" enctype="multipart/form-data">
-                    <div class="formB"><label for="name">Name:</label>
-                    <input type="text" name="name" id="name"><br></div>
-                    <div class="formB"><label for="mail">Email:</label>
-                    <input type="email" name="mail" id="mail" required><br></div>
-                    <div class="formB"><label for="message">Message:</label><br>
-                    <textarea id="message" name="message"></textarea></div>
-                    <input type="submit" id="button" class="formSubmit">
-                </form>
-            </div>
-        </section>
-    </div>
-    </section>
-        
-
-    <!--ASIDE-->         <!--ASIDE-->            <!--ASIDE-->
-
-    <aside title="Go Up"><a href="#"> <!--&#8613;--> &#x2227 </a></aside>
-
-    <!--FOOTER-->         <!--FOOTER-->            <!--FOOTER-->
-    
-    <footer>
-        <div class="footer1">
-            <p class="name2">OneStop.com</p>
-        </div>
-        <div class="footer1">
-            <p><b>NAVIGATION</b></p><br>
-            <ul>
-                <li><a href="../../../../../index.html">Home</a></li>
-                <li><a href="../../../genre.html">Genre</a></li>
-                <li><a href="../../../latest.html">Latest</a></li>
-                <li><a href="../../../about.html">About</a></li>
-                <li><a href="../../../suggest.html">Suggest</a></li>
-            </ul>
-          
-        </div>
-        <div class="footer1">
-            <p><b>QUICK LINKS</b></p><br>
-            <ul>
-                <li><a href="../../../podcasts.html">Podcasts</a></li>
-                <li><a href="../../../sermons.html">Sermons</a></li>
-                <li><a href="../../../blog.html">Blog</a></li>
-                <li><a href="../../../contactus.html">Contact Us</a></li>
-                <li><a href="../../../privacypolicy.html">Privacy Policy</a></li>
-                <li><a href="../../../termsofuse.html">Terms of Use</a></li>
-            </ul>
-        </div>
-        <p>Copyright &copy; 2022 by <b><a href="#">mosson enterprise</a></b></p>
-    </footer>
-    <script src="./Resources/javascript/script.js"></script>
-</body>
-</html>
+<main>
+<h1>Church events and sermons</h1>
+<p>Find an event near you, or a message to watch. Please confirm details with the organiser before you travel.</p>
+<input id="q" type="search" placeholder="Search events and sermons" aria-label="Search events and sermons">
+<nav id="tabs"></nav>
+<p id="path"></p>
+<nav id="folders"></nav>
+<div id="list"></div>
+<p>This site is not run by the churches or organisers listed, and the sermons belong to them.</p>
+</main>
+<script>
+// One event per line: title, start, end, venue, state, Lagos area, note, source
+const B="https://igwc.nigerianbaptist.org/home/",W="Baptist General Workers Conference",N="For church workers.";
+const EVENTS=[
+["Echo Praise Fest 3.0: Afro Ope 2027","2027-01-02","2027-01-02","North Gate Arena, 308 Ikorodu Road, Anthony","Lagos","Mainland","3:00 PM. Free food and drinks. With Steve Hills, Saelem, Oba Reengy, DJ Ofure and Gospel Force.","https://kdsms.net/KTxF2P"],
+["WOFBEC 2027","2027-01-02","2027-01-10","The Covenant Place, Iganmu","Lagos","Mainland","Opens 2 January, 9:00 AM.","https://wofbec.org/conference/"],
+["Liquid Fire Conference 2027","2027-01-02","2027-01-02","Lagos Oriental Hotel","Lagos","Island","12 noon to 6 PM. Free.","https://www.eventbrite.com/e/women-of-purpose-international-network-liquid-fire-conference-2027-tickets-1556733685359"],
+["WOFBEC 2027 final night","2027-01-10","2027-01-10","Tafawa Balewa Square","Lagos","Island","4:00 PM. Free entry.","https://wofbec.org/"],
+[W,"2027-01-06","2027-01-07","Albarka Baptist Church","Kaduna","",N,B],
+[W,"2027-01-08","2027-01-09","First Baptist Church, Garki","Abuja (FCT)","",N,B],
+[W,"2027-01-11","2027-01-12","First Baptist Church","Gombe","",N,B],
+[W,"2027-01-18","2027-01-19","Hebron Baptist Centre, Ibadan","Oyo","",N,B],
+[W,"2027-01-20","2027-01-21","Beulah Baptist Centre, Ogbomoso","Oyo","",N,B],
+[W,"2027-01-26","2027-01-27","Gateway Baptist Church, Calabar","Cross River","",N,B],
+[W,"2027-02-26","2027-02-27","Shephardhill Baptist Church, Obanikoro","Lagos","Mainland",N,B]
+];
+const today=new Date().toLocaleDateString("en-CA",{timeZone:"Africa/Lagos"});
+const fmt=(d,o)=>new Date(d+"T12:00:00Z").toLocaleDateString("en-GB",{...o,timeZone:"UTC"});
+const slug=t=>t.toLowerCase().replace(/[^a-z]+/g,"-").replace(/-$/,"");
+function events(){
+  const live=EVENTS.filter(e=>e[2]>=today).sort((a,b)=>a[1].localeCompare(b[1]));
+  const h=location.hash.slice(1);
+  const state=[...new Set(live.map(e=>e[4]))].sort().find(s=>h===slug(s)||h.startsWith(slug(s)+"-"));
+  const area=["Mainland","Island"].find(a=>state==="Lagos"&&h==="lagos-"+slug(a));
+  const inState=live.filter(e=>!state||e[4]===state);
+  const link=(label,to,n,on)=>`<a href="#${to}"${on?' aria-current="page"':""}>${label} (${n})</a>`;
+  let f=link("All Nigeria","all",live.length,!state);
+  if(state==="Lagos") f+=link("All Lagos","lagos",inState.length,!area)+["Mainland","Island"].map(a=>link(a,"lagos-"+slug(a),inState.filter(e=>e[5]===a).length,a===area)).join("");
+  else f+=[...new Set(live.map(e=>e[4]))].sort().map(s=>link(s,slug(s),live.filter(e=>e[4]===s).length,s===state)).join("");
+  folders.innerHTML=f;
+  path.textContent=["Events","Nigeria",state,area].filter(Boolean).join(" / ");
+  list.innerHTML=inState.filter(e=>!area||e[5]===area).map(e=>`<article><div class="d">${fmt(e[1],{weekday:"short"})}<b>${fmt(e[1],{day:"numeric"})}</b>${fmt(e[1],{month:"short"})}</div><div><h2>${e[0]}</h2>${e[2]!==e[1]?`<p>Until ${fmt(e[2],{day:"numeric",month:"short"})}</p>`:""}<p>${e[3]}, ${e[4]}</p><p>${e[6]} <a href="${e[7]}" target="_blank" rel="noopener">See the source</a></p></div></article>`).join("")||"<p>No upcoming events in this folder yet. Open All Nigeria.</p>";
+}
+// Sermons: title, date, YouTube ID, topic
+const SERMONS=[["Faith is Tenacious","2019-01-06","","Faith"],
+["Faith is Brilliant","2019-01-13","","Faith"],
+["Faith is Visionary","2019-01-20","","Faith"],
+["Lovecode Conference","2019-02-03","","Love"],
+["Lovecode Conference Pst Emmanuel Iren","2019-02-10","","Love"],
+["Lovecode Conference Pst Laju Iren","2019-02-10","","Love"],
+["Lovecode Conference (Butterflies) Pst Emmanuel Iren","2019-02-17","","Love"],
+["Lovecode Conference Pst Laju Iren","2019-02-17","","Love"],
+["Joy Unspeakable","2019-03-03","","Joy"],
+["Joy Is a Miracle","2019-03-10","","Joy"],
+["More than a Conqueror","2019-03-17","",""],
+["Pure Delight","2019-03-24","",""],
+["Joy in the Word","2019-03-31","","Joy"],
+["Amazing Grace; This is Grace","2019-04-07","",""],
+["Amazing Grace; Faith in the Operation of God","2019-04-10","","Faith"],
+["Amazing Grace; Jireh","2019-04-14","",""],
+["Grow Up","2019-04-30","",""],
+["Come To Me","2019-05-26","",""],
+["Rev Up","2019-07-02","",""],
+["Why Pray","2019-07-07","FSXGh_ot3oQ","Prayer and fasting"],
+["How Long Must I Pray","2019-07-14","8P2gGYBI4W0","Prayer and fasting"],
+["How To Pray","2019-07-21","8P2gGYBI4W0","Prayer and fasting"],
+["How To Pray; Part 2","2019-07-24","APecceZiaJw","Prayer and fasting"],
+["Supply Of The Spirit","2019-07-28","",""],
+["Prophetic Order","2019-08-01","",""],
+["Locomotive – How To Win Souls","2019-08-26","",""],
+["Jet Pack","2019-09-15","",""],
+["Fire","2019-09-29","",""],
+["Ecclesia","2019-10-01","",""],
+["Stronger Together","2019-10-06","",""],
+["Finding Home","2019-10-08","",""],
+["Church Mind","2019-10-13","",""],
+["Bounce Back: The ecclesia advantage during crisis.","2019-10-27","",""],
+["The Welfare Code","2019-10-29","",""],
+["The New Normal - Righteousness Consciousness","2019-12-04","",""],
+["The New Normal - Exercising Your Victory Over Sin","2019-12-05","",""],
+["The New Normal - Vital Signs: When is my spirit normal?","2019-12-05","",""],
+["The New Normal - Joy as a Weapon","2019-12-06","","Joy"],
+["The New Normal - Prophecy","2019-12-06","",""],
+["The New Normal - Finale","2019-12-08","",""],
+["Heritage","2019-12-22","",""],
+["2019 Watch Night Service","2019-12-31","",""],
+["Special Thanksgiving Sunday","2022-01-02","n_BO6Uo1E4U",""],
+["Apostolic Visit Ibadan - Day 1 - The Recipe For Greatness - Humility","2022-01-07","jCg4v0l3Zv0",""],
+["Apostolic Visit Ibadan - Day 2 Morning - Humility In Prayer","2022-01-08","4xU2ik_hF3k","Prayer and fasting"],
+["Apostolic Visit Ibadan; Day 2 Noon; Areas For Change","2022-01-08","8nt2ySfTF6o",""],
+["What To Do With Kairos","2022-01-09","0GSsnUP52CU",""],
+["Apostolic Visit Abuja; Three Uncommon Secrets in Prayer","2022-01-12","4-qteh21SjI","Prayer and fasting"],
+["Futuring; Taking Tomorrow Today","2022-01-16","fsaVOEW2dt8",""],
+["FaithBook","2022-01-23","AzjKbYCOEx0","Faith"],
+["The Honour Currency","2022-01-30","LSnpwRYsd1c",""],
+["LoveCode; Breakfast","2022-02-06","aALKDuZWuUk","Prayer and fasting"],
+["Love Walk","2022-02-09","cwJCLNyg4J4","Love"],
+["LoveCode; Greenlight & Darkness","2022-02-13","FpsGh1en0LA","Love"],
+["Growing In Love","2022-02-23","HfEwsshvqqM","Love"],
+["LoveCode; Greenlight & Darkness II","2022-02-27","B6rk7Lce1fk","Love"],
+["By The Spirit","2022-03-02","Zj6QhWhaaug",""],
+["The Ministry of the Spirit","2022-03-06","BtPQDzcsH1A",""],
+["When I Dont Feel Close To God","2022-03-09","MeRs7SQg05s",""],
+["The Ministry Of The Spirit II","2022-03-13","9_2UnQYBj3U",""],
+["The Ministry Of The Spirit III; Jetpack","2022-03-20","oZf24MQB3LM",""],
+["Praying In Tongues","2022-03-23","58bV7Qq-33c","Prayer and fasting"],
+["Sponsored By The Spirit","2022-03-27","XVbA2w7FETU",""],
+["The Devotion Code","2022-03-30","BrGmHd_TtTY",""],
+["Yeshua: The God-man","2022-04-03","sQJJB2AlKH0",""],
+["Immanuel; Jesus the Man","2022-04-10","23xQ-pW5JW8",""],
+["Yeshua; The Captain Of Our Salvation","2022-04-17","19nCMB-TxEM",""],
+["Yeshua; The Logos","2022-04-24","SxW_CArIims",""],
+["Light","2022-05-01","BMlqIkB1sH0",""],
+["Light In A Dark World","2022-05-04","irTvHZXjuiQ",""],
+["Creative Miracles","2022-05-08","bsM2KSLXOQw",""],
+["APV Illorin; Simple People","2022-05-13","UsGCMuArJpA",""],
+["APV Illorin; Simple Message","2022-05-14","9jQjSNohBl8",""],
+["How God Leads You","2022-05-15","Q8NGyiKHeNY",""],
+["Common Sense Guide To Divine Leading","2022-05-18","keXVe-Gf76s",""],
+["Divine Leading Through Prayer","2022-05-22","OPP3tz6LCf8","Prayer and fasting"],
+["Training The Human Spirit","2022-05-29","8uPg2-midCE",""],
+["APV; Akwa Ibom; Euangelion","2022-06-03","Uwwbe38mEC8",""],
+["APV Akwa Ibom; Understanding Spiritual Altars","2022-06-04","-LZ5ktTuDes",""],
+["APV; Akwa Ibom; Tongues","2022-06-04","-LZ5ktTuDes",""],
+["True Gold; The Purpose Of Money","2022-06-05","18HK-Qpqwpo","Money"],
+["True Gold; Financial Stewardship","2022-06-08","TD6haDM2r9M","Money"],
+["True Gold; The Giving Code","2022-06-12","sprtABTy4fo",""],
+["True Gold; The love of Money","2022-06-19","ZZaY6yyQyek","Love"],
+["True Gold; Durable Riches And Righteousness","2022-06-26","QMe-QXX7JeQ",""],
+["True Gold; 12 Common Sense Rules To Handling Your Finances","2022-06-29","qCYce4q6fI4","Money"],
+["APV Abeokuta; Koinonia; The Importance Of Fellowship","2022-07-08","QUN0jkBEaoI",""],
+["APV Abeokuta; Koinonia; The Fellowship Of The Spirit","2022-07-09","LKkyE5Z36cg",""],
+["Purposefully; Giving Your Life A Meaning","2022-07-10","xzxYz4GXbZI",""],
+["Purposefully; Sacrifice","2022-07-17","g0J5IKxpTbQ",""],
+["Purposefully; Soar; Confidence in Purpose","2022-07-24","mAF2HvoEuhM",""],
+["Purposefully; The Zeal Of The Lord","2022-07-31","aOWBt2dY4uA",""],
+["Symphony","2022-08-07","Epdpa4ItBHU",""],
+["Octane; A Call to Prayer","2022-09-04","MQoCSfUjCJE","Prayer and fasting"],
+["Hypertrophy; The School of the Spirit","2022-09-11","5ilEAcdJxjg",""],
+["The Prayer No One Sees","2022-09-14","42yFQPGpJsU","Prayer and fasting"],
+["Octane; Touch & Agree","2022-09-18","2UhNlILuVp8",""],
+["Octane; Special Family Intercession & Miracle Service","2022-09-25","hscF7fWeN-g",""],
+["Octane; How To Pray; The 5C's of Prayer","2022-09-28","tpvlMaEHsbQ","Prayer and fasting"],
+["Ecclesia; Understanding God's Family","2022-10-02","",""],
+["CCI AGO Inaugral Service; Church Mind","2022-10-16","7RxQvbEbS50",""],
+["Church Power; The Power Of One","2022-10-30","CG4piOIzm5w",""],
+["Delight In The Word; The Way To Spiritual Maturity","2022-11-06","p3CuY1d_crY",""],
+["How to study the Bible","2022-11-09","qkwxWfj_hDg",""],
+["Every Wind Of Doctrine","2022-11-20","EV5lUPtETts",""],
+["Special Thanksgiving Service","2023-01-01","43BzVV62rl4",""],
+["Saving Faith","2023-01-08","hr597jph2hc","Faith"],
+["Fast Forward: Fasting","2023-01-11","nIGAdqF5eXs","Prayer and fasting"],
+["Solid Faith","2023-01-15","Aaw8IqjS5As","Faith"],
+["Fast Forward: Hardness of Heart","2023-01-18","pKIh4WSL5HE","Prayer and fasting"],
+["Priceless Faith","2023-01-22","UTMinqA6S48","Faith"],
+["How to Glorify God","2023-01-25","u2ac_I4RZ9Y",""],
+["Contagious Faith","2023-01-29","-bE2tUfOCv8","Faith"]];
+let done=[];
+try{done=JSON.parse(localStorage.getItem("done")||"[]")}catch(e){}
+const MONTHS="January February March April May June July August September October November December".split(" ");
+const CHURCHES=["Celebration Church","Saints Community Church","RCCG","Living Faith","MFM","Deeper Life","Daystar","House on the Rock","Covenant Christian Centre","Christ Embassy"];
+const heard=l=>l.filter(e=>done.includes(key(e))).length;
+const folder=(label,to,l,on,unit)=>`<a href="#${to}" class="${l.length?"":"empty"}"${on?' aria-current="page"':""}>${label}<small>${!l.length?"Coming soon":unit?l.length+" "+unit:heard(l)+" of "+l.length+" listened"+(heard(l)===l.length?" ✓":"")}</small></a>`;
+const key=e=>e[2]||e[1]+"|"+e[0];
+const card=e=>`<article>${e[2]?`<div class="d v"><img src="https://i.ytimg.com/vi/${e[2]}/mqdefault.jpg" alt="" onerror="this.parentNode.remove()"></div>`:""}<div><h2>${e[0]}</h2><p>Celebration Church, ${fmt(e[1],{day:"numeric",month:"short",year:"numeric"})}</p><p><a href="https://www.youtube.com/${e[2]?"watch?v="+e[2]:"results?search_query="+encodeURIComponent("Celebration Church Emmanuel Iren "+e[0])}" target="_blank" rel="noopener">${e[2]?"Watch on YouTube":"Search for it on YouTube"}</a></p><button data-id="${key(e).replace(/"/g,"&quot;")}" aria-pressed="${done.includes(key(e))}">${done.includes(key(e))?"✓ Listened":"Mark as listened"}</button></div></article>`;
+const crumbs=c=>c.map((x,i)=>i<c.length-1?`<a href="#${x[1]}">${x[0]}</a>`:x[0]).join(" / ");
+function sermons(h){
+  let f="",l=[],c,empty="Open a folder.";
+  if(h.startsWith("topic")){
+    const names=["Faith","Prayer and fasting","Love","Joy","Money"],open=names.find(n=>h==="topic-"+slug(n));
+    f=names.map(n=>folder(n,"topic-"+slug(n),SERMONS.filter(e=>e[3]===n),n===open)).join("");
+    c=[["Topics","topic"]];
+    if(open){c.push([open,h]);l=SERMONS.filter(e=>e[3]===open);empty="No sermons here yet."}
+  }else{
+    const [,id,y,m]=h.split("-");
+    c=[["Churches","church"]];
+    if(id!=="cci"){f=CHURCHES.map((n,i)=>folder(n,i?"church":"church-cci",i?[]:SERMONS,false)).join("")}
+    else{
+      c.push(["Celebration Church","church-cci"]);
+      const inY=x=>SERMONS.filter(e=>e[1].startsWith(x));
+      if(!y)f=["2023","2022","2021","2020","2019"].map(x=>folder(x,"church-cci-"+x,inY(x))).join("");
+      else{
+        c.push([y,"church-cci-"+y]);
+        const inM=i=>inY(y+"-"+String(i).padStart(2,"0"));
+        f=MONTHS.map((n,i)=>folder(n,`church-cci-${y}-${i+1}`,inM(i+1),+m===i+1)).join("");
+        if(m){c.push([MONTHS[m-1],h]);l=inM(+m);empty="No sermons added for this month yet."}
+      }
+    }
+  }
+  folders.innerHTML=f;path.innerHTML=crumbs(c);
+  list.innerHTML=l.map(card).join("")||(h==="church"?"":`<p>${empty}</p>`);
+}
+function show(){
+  const h=location.hash.slice(1), s=h.startsWith("church")?"church":h.startsWith("topic")?"topic":"";
+  tabs.innerHTML=[["Events","all",""],["Churches","church","church"],["Topics","topic","topic"]].map(t=>`<a href="#${t[1]}"${s===t[2]?' aria-current="page"':""}>${t[0]}</a>`).join("");
+  const w=q.value.trim().toLowerCase();
+  if(!w)return s?sermons(h):events();
+  const ev=EVENTS.filter(e=>e[2]>=today&&e.slice(0,7).join(" ").toLowerCase().includes(w));
+  const se=SERMONS.filter(e=>(e[0]+" "+e[3]+" Celebration Church").toLowerCase().includes(w));
+  folders.innerHTML="";path.textContent=`Search results: ${ev.length+se.length}`;
+  list.innerHTML=ev.map(e=>`<article><div><h2>${e[0]}</h2><p>${fmt(e[1],{day:"numeric",month:"short"})}, ${e[3]}, ${e[4]}</p><p><a href="${e[7]}" target="_blank" rel="noopener">See the source</a></p></div></article>`).join("")+se.map(card).join("")||"<p>Nothing found. Try another word.</p>";
+}
+list.addEventListener("click",ev=>{
+  const id=ev.target.dataset.id;if(!id)return;
+  done=done.includes(id)?done.filter(x=>x!==id):[...done,id];
+  try{localStorage.setItem("done",JSON.stringify(done))}catch(e){}
+  show();
+});
+q.addEventListener("input",show);
+addEventListener("hashchange",()=>{q.value="";show()});show();
+</script>
 </body>
 </html>
